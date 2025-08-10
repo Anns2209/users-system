@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Users Management</title>
+  <link rel="stylesheet" href="style.css?v=3" />
+
+</head>
+<body>
+  <header class="page-header">
+    <div class="wrap">
+      <h1>Users Management</h1>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- Add user -->
+    <section class="card">
+      <h2>Add New User</h2>
+      <form class="form-grid" onsubmit="event.preventDefault(); addUser();">
+        <input id="name" type="text" placeholder="Name" required />
+        <input id="email" type="email" placeholder="Email" required />
+        <input id="contract_end" type="date" required />
+        <button type="submit" class="btn btn-primary">Add</button>
+      </form>
+    </section>
+
+    <!-- All users -->
+    <section class="card">
+      <h2>All Users</h2>
+      <ul id="allUsers" class="list"></ul>
+    </section>
+
+    <!-- Expiring -->
+    <section class="card card-warning">
+      <h2>Expiring Contracts (Next 30 Days)</h2>
+      <ul id="expiringUsers" class="list"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
