@@ -38,10 +38,3 @@ docker-compose up --build
 Odpri aplikacijo v brskalniku:
 http://localhost:5500
 
-
-Zakaj izbrane tehnologije?
-
-Flask: Izbrala sem Python z Flask, ker je lahek, enostaven za učenje in omogoča zelo hitro postavitev API-ja brez kompleksnih nastavitev. Flask ponuja pregledno strukturo kode, dobro dokumentacijo ter preprosto integracijo z relacijskimi bazami, kar je bilo idealno za ta projekt. V primerjavi z Rustom, Javo ali JavaScript ogrodji sem lahko funkcionalnosti implementirala hitreje in z manj začetne konfiguracije.
-SQLite: idealen za manjše projekte, saj ne zahteva ločene namestitve in konfiguracije.
-HTML: Lažje vzdrževanje za manjše projekte z manj logike na strani odjemalca v primerjavi z Reacta ki je bolj ustrezen za obsežne aplikacije s kompleksnimi uporabniškimi vmesniki.
-Docker: zagotavlja, da celotna aplikacija deluje neodvisno od lokalnih nastavitev.
